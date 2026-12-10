@@ -1,0 +1,12 @@
+.exercicio {
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 16px;
+    margin-bottom: 30px;
+}
+.exercicio p{
+    line-height: 1.6;
+}
+.exercicio h1 {
+    margin-bottom: 10px;
+}

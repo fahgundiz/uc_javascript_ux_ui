@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}
+    Exercício 02 - nome, idade e profissão
+{% endblock %}
+{% block styles %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/ex_01.css')}}">
+{% endblock %}
+
+{% block content %}
+    <div class="exercicios-container">
+        <div class="exercicio">
+            <h1>Exercício 02</h1>
+            <p>Desenvolva um programa em JavaScript que contenha variáveis responsáveis por 
+                armazenar o nome, a idade e a profissão de uma pessoa. Utilize a palavra-chave 
+                let para declarar as variáveis e, em seguida, altere o valor armazenado em pelo 
+                menos duas delas. Utilize console.log() para apresentar os valores antes e depois 
+                das alterações, identificando como funciona a atribuição de novos valores às 
+                variáveis. </p>
+        </div>
+        <div class="exercicio">
+            <h1>Variáveis declaradas</h1>
+            <p id="nome"></p>
+            <p id="idade"></p>
+            <p id="profissao"></p>
+            <p>console.log para mostrar as variáveis -> aperte f12 e clique console</p>
+        </div>
+        <div class="exercicio">
+            <h1>Alterando valor das variáveis</h1>
+            <p id="nome_alterado"></p>
+            <p id="idade_alterado"></p>
+            <p id="profissao_alterado"></p>
+            <p>console.log para mostrar as variáveis -> aperte f12 e clique console</p>
+        </div>
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/ex_02.js')}}" defer></script>
+
+{% endblock %}

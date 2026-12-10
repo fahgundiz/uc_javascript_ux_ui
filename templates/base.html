@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> {% block title %}Base {% endblock %} </title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/base.css')}}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap" rel="stylesheet">  
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    {% block styles%} {% endblock %}
+</head>
+
+<body>
+    <header class="nav-container">
+        <nav class="nav-interno">
+
+            <a href="{{url_for('home')}}" class="logo">Fahgundiz</a>
+            
+            <button class="btn-icone burguer" id="burguer" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+
+            <ul class="menu" id="menu">
+
+                <li class="item">
+                    <button class="btn-menu" aria-haspopup="true" aria-expanded="false">
+                        Administrador <i class="fa-solid fa-chevron-down chev" aria-hidden="true"></i>
+                    </button>
+
+                    <ul class="dropdown">
+                        <li><a href="{{url_for('auditoria')}}">Auditoria</a></li>
+                        <li><a href="{{url_for('usuarios')}}">Usuários</a></li>
+                        <li><a href="{{url_for('cadastrar_usuario')}}">Cadastrar usuário</a></li>
+                    </ul>    
+                </li>
+
+                <li class="item">
+                    <button class="btn-menu" aria-haspopup="true" aria-expanded="false">
+                        Javascript <i class="fa-solid fa-chevron-down chev" aria-hidden="true"></i>
+                    </button>
+
+                    <ul class="dropdown">
+                        <li><a href="{{url_for('ex_01')}}">Exercício 01</a></li>
+                        <li><a href="{{url_for('ex_02')}}">Exercício 02</a></li>
+                        <li><a href="{{url_for('ex_03')}}">Exercício 03</a></li>
+                        <li><a href="{{url_for('ex_04')}}">Exercício 04</a></li>
+                        <li><a href="{{url_for('ex_03')}}">Exercício 05</a></li>
+                        <li><a href="{{url_for('ex_03')}}">Exercício 06</a></li>
+                        <li><a href="{{url_for('ex_03')}}">Exercício 07</a></li>
+                        <li><a href="{{url_for('ex_03')}}">Exercício 08</a></li>
+                    </ul>    
+                </li>
+
+                <li><a href="#" class="menu-link">Placeholder lol</a></li>
+                <li><a href="{{url_for('logout')}}" class="menu-link">Sair</a></li>
+            </ul>
+
+            <div class="acoes">
+                <button class="btn-icone btn-notificacao" aria-label="Buscar">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                </button>
+
+                <button class="btn-icone" aria-label="Notificações">
+                    <i class="fa-regular fa-bell" aria-hidden="true"></i>
+                    <span class="badge"></span>
+                </button>
+
+                <img src="{{url_for('imagem_perfil')}}" alt="Foto do usuário" class="avatar" aria-label="Perfil">
+
+                <button class="btn-pixel">
+                    Inscreva-se
+                </button>
+            </div>
+        </nav>
+    </header>
+
+        <div class="container">
+            {% block content %}{% endblock %}
+        </div>
+    
+        <script src="{{url_for('static', filename='script/base.js')}}"></script>
+        {% block script %}
+
+        {% endblock %}
+</body>
+
+</html>

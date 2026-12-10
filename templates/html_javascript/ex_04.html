@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}
+    Exercício 04 - Cadastro de produtos
+{% endblock %}
+{% block styles %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/ex_01.css')}}">
+{% endblock %}
+
+{% block content %}
+    <div class="exercicios-container">
+        <div class="exercicio">
+            <h1>Exercício 04</h1>
+            <p>Desenvolva uma funcionalidade de cadastro de produtos utilizando HTML e 
+                JavaScript dentro do projeto Flask. A página deverá possuir campos para informar 
+                o nome do produto, o preço e a quantidade disponível em estoque. Crie um 
+                arquivo chamado cadastro_produtos.js para desenvolver a funcionalidade. Utilize 
+                variáveis para armazenar os valores informados pelo usuário, calcule o valor total 
+                dos produtos considerando o preço e a quantidade e apresente o resultado 
+                diretamente na página utilizando JavaScript. Utilize addEventListener() para 
+                capturar o evento de clique do botão. </p>
+        </div>
+        <div class="exercicio">
+            <h1>Cadastro de produto</h1>
+            <label for="nome_produto">Nome do produto:</label>
+            <input type="text" placeholder="Arroz" id="nome_produto">
+            
+            <label for="preco_produto">Preço:</label>
+            <input type="number" placeholder="50" id="preco_produto">
+
+            <label for="quantidade_produto">Quantidade:</label>
+            <input type="number" placeholder="10" id="quantidade_produto">
+
+            <button id="cadastrar">Calcular valor total</button>
+
+            <p id="resultado"></p>
+        </div>
+
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/cadastro_produto.js')}}" defer></script>
+
+{% endblock %}

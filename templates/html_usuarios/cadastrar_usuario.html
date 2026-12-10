@@ -1,0 +1,121 @@
+{% extends "base.html" %}
+
+{% block title %} Cadastrar Usuário {% endblock %}
+
+{% block styles %} 
+    <link rel="stylesheet" href="{{url_for('static', filename='css/usuarios.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='css/cadastrar_usuario.css')}}">
+{% endblock %}
+
+{% block content %}
+
+
+
+<div class="usuario-pagina">
+
+    <div class="usuario-cabecalho">
+
+        <div>
+            <h1>Cadastrar</h1>
+            <p>Cadastre um novo usuário no sistema.</p>
+        </div>
+    </div>
+
+    {% if erro %}
+        <div class="usuario-erro">
+            {{ erro }}
+        </div>
+    {% endif %}
+
+    <form action="{{ url_for('cadastrar_usuario') }}" method="POST" class="usuario-form">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        
+        <div class="campo">
+            <label for="usuario">Usuário</label>
+
+            <input
+                type="email"
+                id="usuario"
+                name="usuario"
+                value="{{ dados.get('usuario') if dados else '' }}"
+                required
+            >
+        </div>
+
+        <div class="campo">
+            <label for="nascimento">Data de nascimento</label>
+            <input
+                type="date"
+                id="nascimento"
+                name="nascimento"
+                value="{{ dados.get('nascimento') if dados else '' }}"
+                required
+            >
+        </div>
+
+        <div class="campo">
+            <label for="perfil">Perfil</label>
+
+            <select
+                id="perfil"
+                name="perfil"
+                required
+            >
+                <option value="">Selecione um perfil</option>
+
+                <option
+                    value="usuario"
+                    {% if dados and dados.get('perfil') == "usuario" %}
+                        selected
+                    {% endif %}
+                >
+                    Usuário
+                </option>
+
+                <option
+                    value="administrador"
+                    {% if dados and dados.get('perfil') == "administrador" %}
+                        selected
+                    {% endif %}
+                >
+                    Administrador
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="campo">
+            <label for="senha">Senha</label>
+
+            <input
+                type="password"
+                id="senha"
+                name="senha"
+                minlength="8"
+                required
+            >
+        </div>
+
+        <div class="campo">
+            <label for="confirmar_senha">Confirmar senha</label>
+
+            <input
+                type="password"
+                id="confirmar_senha"
+                name="confirmar_senha"
+                minlength="8"
+                required
+            >
+        </div>
+
+        <div class="usuario-botoes">
+            <a href="{{ url_for('usuarios') }}" class="btn-cancelar">Cancelar</a>
+            <button type="submit" class="btn-pixel">Cadastrar</button>
+        </div>
+
+    </form>
+
+</div>
+{% endblock %}

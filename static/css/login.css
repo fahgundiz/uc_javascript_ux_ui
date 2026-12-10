@@ -1,0 +1,176 @@
+/* Reset geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pixelify Sans", sans-serif;
+}
+/* Main e body */
+main {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    min-height: 100dvh;
+    width: 100%;
+}
+
+.container-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #333;
+    padding: 20px;
+    border-radius: .5rem;
+    width: 100%;
+    max-width: clamp(280px, 90vw, 600px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    margin-top: clamp(1rem, 6vh, 5rem);
+
+}
+/* Leitor de tela */
+.sr-only{
+    position: absolute;
+    height: 1px;
+    width: 1px;
+    margin: -1px;
+    padding: 0;
+    display: none;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    white-space: nowrap;
+}
+/* Div dos campos usuario e senha */
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 3rem;
+    border-radius: .8rem;
+    margin-bottom: .5rem;
+}
+/* Inputs de usuario e senha */
+.input-box input {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #333;
+    outline: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    padding: 1.2rem;
+}
+.input-box input:hover {
+    border: 3px solid #333;
+}
+/* Icones dos inputs */
+.input-box i{
+    position: absolute;
+    top: 30%;
+    font-size: 1.2rem;
+    right: 1rem;
+
+}
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+/* Fieldset do form */
+fieldset {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+/* legenda do formulario */
+legend{
+    text-align: center;
+    font-size: clamp(1.2rem, 10vw, 1.6rem);
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+.btn {
+    width: 100%;
+    padding: 1.1rem;
+    border-radius: 12px;
+    border: none;
+    background-color: #118AB2;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    transition: background-color .3s ease, transform .3s ease;
+    margin-bottom: .5rem;
+}
+
+.btn:hover {
+    background-color: #0f7496;
+    transform: translateY(-3px);
+}
+.btn-cadastrar {
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+    padding: 1.1rem;
+    border-radius: 12px;
+    border: none;
+    background-color: #333;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    transition: background-color .3s ease, transform .3s ease;
+}
+
+.btn-cadastrar:hover {
+    background-color: #242323;
+    transform: translateY(-3px);
+}
+
+/* Header */
+header {
+    background-color: #0F172A;
+    height: 10%;
+    color: #f5f5f5;
+    text-align: center;
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+/* Footer */
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0F172A;
+    height: 10%;
+    color: #f5f5f5;
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    text-align: center;
+}
+footer p {
+    color: #f5f5f5;
+    font-size: 1.2rem;
+}
+/* Mensagem de sucesso após cadastro */
+
+/* Responsividade para celular */
+@media (max-width:500px) {
+    .container-login {
+        border: none;
+        max-width: 100%;
+        box-shadow: none;
+    }
+}
+
+

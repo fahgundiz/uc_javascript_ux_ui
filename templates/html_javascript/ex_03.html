@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}
+    Exercício 03 - nome, idade e profissão
+{% endblock %}
+{% block styles %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/ex_01.css')}}">
+{% endblock %}
+
+{% block content %}
+    <div class="exercicios-container">
+        <div class="exercicio">
+            <h1>Exercício 03</h1>
+            <p>Crie um programa em JavaScript que declare variáveis para armazenar diferentes 
+                tipos de dados, como texto, número, valor lógico, ausência intencional de valor e 
+                variável sem inicialização. Utilize as palavras-chave let e const conforme 
+                necessário. Em seguida, utilize o operador typeof para identificar o tipo de cada 
+                variável e apresente os resultados no console. Ao finalizar, identifique os tipos de 
+                dados encontrados.</p>
+        </div>
+        <div class="exercicio">
+            <h1>Tipos de  dados</h1>
+            <p id="texto">Texto:</p>
+            <p id="numero">Número:</p>
+            <p id="boolean">Boolean:</p>
+            <p id="none">None:</p>
+            <p id="variavel_sem_inicializacao">Variável sem inicialização:</p>
+            <p>Aperte f12 para ver o console.log</p>
+        </div>
+
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/ex_03.js')}}" defer></script>
+
+{% endblock %}

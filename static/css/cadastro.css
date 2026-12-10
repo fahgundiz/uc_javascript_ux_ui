@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Botoes */
+.btn {
+    width: 100%;
+    padding: 1.1rem;
+    border-radius: 12px;
+    border: none;
+    background-color: #118AB2;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    transition: background-color .3s ease, transform .3s ease;
+    margin-bottom: .5rem;
+}
+
+.btn:hover {
+    background-color: #0f7496;
+    transform: translateY(-3px);
+}
+.btn-voltar {
+    display: block; /* Permite que o link expanda */
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+    padding: 1.1rem;
+    border-radius: 12px;
+    border: none;
+    background-color: #333;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    transition: background-color .3s ease, transform .3s ease;
+}
+
+.btn-voltar:hover {
+    background-color: #242323;
+    transform: translateY(-3px);
+}
+/* body */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+    width: 100%;
+}
+/* main */
+main {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+/* formulário */
+legend {
+    text-align: center;
+    font-size: clamp(1.2rem, 6vw, 1.5rem);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: clamp(280px,90vw,600px);
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    margin-top: 3rem;
+}
+
+/* Inputs do formulario */
+.input-box {
+    width: 100%;
+    height: 3rem;
+    border-radius: .8rem;
+    margin-bottom: .5rem;
+    position: relative;
+}
+/* Icone dos inputs */
+.input-box i {
+    position: absolute;
+    top: 15px;
+    right: 10px;
+    font-size: 1.2rem;
+}
+.input-box input {
+    width: 100%;
+    height: 100%;
+    outline: none;
+    border-radius: .8rem;
+    outline: none;
+    border: 2px solid black;
+    font-size: 1.2rem;
+    padding-left: 1rem;
+}
+/* Oculta o icone do calendario*/
+input[type="date"]::-webkit-calendar-picker-indicator {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    cursor: pointer;
+    opacity: 0; /* ícone fica invisivel mas ocupa a tela inteira*/
+}
+/* Leitor de tela */
+.sr-only{
+    position: absolute;
+    height: 1px;
+    width: 1px;
+    margin: -1px;
+    padding: 0;
+    display: none;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    white-space: nowrap;
+}
+
+fieldset{
+    border: none;
+}
+
+/* Header */
+header {
+    background-color: #0F172A;
+    height: 10%;
+    color: #f5f5f5;
+    text-align: center;
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+/* Footer */
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0F172A;
+    height: 10%;
+    color: #f5f5f5;
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    text-align: center;
+}
+footer p {
+    color: #f5f5f5;
+    font-size: 1.2rem;
+}
+
+/* Responsividade para celular */
+@media (max-width: 500px) {
+    form {
+        margin-top: 5rem;
+        box-shadow: none;
+        max-width: 100%;
+        padding: 10px;
+    }
+    footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+    }
+}

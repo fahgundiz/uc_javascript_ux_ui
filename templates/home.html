@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title%}
+Home
+{% endblock%}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+{% block content %}
+<h1 class="titulo">Sistema</h1>
+
+<div class="grid-menu">
+
+    <a href="{{url_for('usuarios')}}" class="card">Usuários</a>
+
+    <a href="{{url_for('cadastrar_usuario')}}" class="card">Cadastrar usuário</a>
+
+    <a href="{{url_for('perfil')}}" class="card">Editar perfil</a>
+
+
+    <a href="{{ url_for('logout') }}" class="card sair">
+        Sair
+    </a>
+
+</div>
+{% endblock %}

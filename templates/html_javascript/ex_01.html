@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}
+    Exercício 01 - Declarar 3 variaveis 
+{% endblock %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/ex_01.css') }}">
+{% endblock %}
+
+
+{% block content %}
+    <div class="exercicios-container">
+        <div class="exercicio">
+            <h1>Exercício 01</h1>
+            <p>Crie um programa em JavaScript que declare três variáveis utilizando as palavras
+                chave let, const e var. Armazene em cada variável informações diferentes, como 
+                nome, idade e cidade. Em seguida, utilize a instrução console.log() para 
+                apresentar os valores armazenados. Ao finalizar, identifique a diferença entre as 
+                três formas de declaração de variáveis. </p>
+        </div>
+        <div class="exercicio">
+            <h1>Variável <strong>var</strong></h1>
+            <p><strong>var</strong>: Possui um escopo global ou de função</p>
+            <p>Exemplo: Se criaada dentro de um if ou for, vaza para fora do bloco</p>
+        </div>
+        <div class="exercicio">
+            <h1>Variável <strong>let</strong></h1>
+            <p><strong>let/const</strong>: Tem escopo de bloco({}) existindo apenas dentro do bloco declarado</p>
+            <p>Exemplo: Se criada dentro de um if ou for, vaza para fora do bloco</p>
+        </div>
+        <div class="exercicio">
+            <h1>Variável <strong>const</strong></h1>
+            <p><strong>const</strong>: Não permite atribuir novos valores</p>
+            <p>Exemplo: Se tentar colocar const x = 10; x=20; vai dar erro </p>
+        </div>
+        
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/ex_01.js')}}" defer></script>
+{% endblock %}

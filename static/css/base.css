@@ -1,0 +1,297 @@
+:root {
+    color-scheme: dark;
+    --fundo: #050816;
+    --linha: #1b2238;
+    --texto: #e8ecf6;
+    --branco: #fff;
+    --mutado: #aab2c8;
+    --acento: #4cc2ff;
+    --amarelo: #ffd426;
+    --amarelo-escuro: #c9990a;
+    --ativo: #141c33;
+    --fonte: "Pixelify Sans", "Courier New", monospace;
+    --fonte-2: "Space Grotesk", system-ui, sans-serif;
+}
+/* ===== RESET GLOBAL ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/* ===== BODY ===== */
+
+body {
+  min-height: 100vh;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte-2);
+}
+:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 2px;
+}
+/* ===== HEADER ===== */
+.nav-container {
+  position: sticky; /* Prende na tela*/
+  top: 0; /* Posiciona no topo da página */
+  z-index: 100; /* Garante que fique por cima dos outros elementos da página */
+  background: var(--fundo);
+  border-bottom: 1px solid var(--linha);
+}
+.nav-interno {
+  max-width: 1280px; /* Largura máxima do menu */
+  margin: 0 auto; /* Centraliza o nav */
+  padding: 0 24px; /* Adiciona um padding lateral */
+  height: 76px; /* Define altura do nav */
+  display: flex; /* Organiza os itens na horizontal */
+  align-items: center; /* Alinha a vertical dos itens */
+  gap: 8px; /* Adiciona leve espaçamento entre os itens */
+}
+/* ===== LOGO ===== */
+.logo {
+  display: flex; /* Coloca os itens lado a lado */
+  align-items: center; /* Alinha verticalmente */
+  gap: 14px; /* Adiciona espaçamento entre os itens lado a lado */
+  margin-right: 20px; /* Margem a direita */
+  text-decoration: none; /* Retira sublinhado */
+  font-family: var(--fonte);
+  font-weight: 700;
+  font-size: 2rem;
+  color: var(--branco);
+}
+/* ===== MENU E BOTÕES ===== */
+.menu {
+  display: flex; /* Alinha lateralmente os itens do menu*/
+  align-items: center; /* Alinha verticalmente os itens */
+  gap: 4px; /* Espaçamento entre os itens */
+  list-style: none; /* Retira as bolinhas dos itens */
+}
+.btn-menu, .menu-link {
+  display: flex; /* Coloca os itens lado a lado */
+  align-items: center; /* Alinha verticamente ao centro */
+  gap: 8px;
+  height: 50px; /* Altura da caixa dos menu-item e btn-menu */
+  padding: 0 16px; /* Padding lateral */
+  border: 0; /* Sem borda */
+  border-radius: 8px; /* Arredonda a borda */
+  background: transparent; /* Fundo fica sem cor ou transparente */
+  color: var(--texto);
+  font: 500 1.2rem var(--fonte-2);
+  text-decoration: none; /* Retira sublinhado dos links*/
+  cursor: pointer; /* Vira mouse ao passar por cima */
+  transition: background .2s, color .2s; /*Transição do fundo e cor do texto ao passar o mouse */
+}
+.btn-menu:hover, .menu-link:hover {
+  background: var(--ativo);
+}
+/* SETA E O ESTADO DE ABERTO dos BOTÕES */
+.btn-menu[aria-expanded = "true"] {
+  background: var(--ativo); /* Quando for clicado coloca o fundo  */
+  color: var(--acento); /* Quando for clicado o texto fica azul */
+}
+.chev {
+  font-size: 14px; /* Aumenta o tamanho da seta do botao administrador */
+  transition: transform .2s; /*adiciona transicao */
+}
+.btn-menu[aria-expanded="true"] .chev {
+  transform: rotate(180deg); /* Muda a direção da seta quando clicada o btn admnistrador */
+}
+/* ===== DROPDOWN ===== */
+.item {
+  position: relative; /* Deixa posicao relativa para o dropdown se posicionar com referencia a esse elemento */
+}
+.dropdown {
+  border: 2px solid red;
+  position: absolute; /*Posiciona com referencia ao ancestral com position relative */
+  top: calc(100% + 20px); /* Posiciona embaixo do item + 20px de distancia */
+  left: 0;
+  min-width: 280px; /*Tamanho minimo da largura do menu dropdown */
+  padding: 10px 0; /*Padding em cima e embaixo */
+  list-style: none; /* Retira as bolinhas da lista */
+  background: var(--fundo); /* Fundo do dropdown */
+  border: 1px solid #2a3350; /* Borda fininha */
+  border-radius: 8px; /* Arredondamento da borda */
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .6); /* Sombra leve */
+  opacity: 0; 
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: opacity .2s, transform .2s, visibility .2s;
+}
+/* Quando o dropdown for clicado adiciona classe open com js */
+.item.open .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+/* O link do dropdown */
+.dropdown a {
+  display: block;
+  padding: 16px 28px;
+  color: var(--texto);
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+/* QUando passar o mouse, ou usar tab nos links */
+.dropdown a:hover, .dropdown a:focus-visible {
+  background: var(--ativo);
+  color: var(--acento);
+}
+
+/* ===== AÇÕES DA DIREITA DO NAV ===== */
+.acoes {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+/* LUPA E SINO  */
+.btn-icone {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--mutado);
+    cursor: pointer;
+}
+
+.btn-icone:hover {
+    color: var(--branco);
+    background: var(--ativo);
+}
+
+.btn-icone i {
+    font-size: 22px;
+}
+/* ===== Bolinha do sino, o avatar e o botao amarelo ===== */
+.btn-notificacao {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 6px;
+    right: 7px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #ff5a5f;
+    border: 2px solid var(--fundo);
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #3a4468;
+    background: linear-gradient(135deg, #6b8cff, #b46bff);
+    color: #fff;
+    font: 700 20px var(--fonte);
+    cursor: pointer;
+}
+
+.btn-pixel {
+    font-family: var(--fonte);
+    font-weight: 700;
+    font-size: 20px;
+    color: #1a1200;
+    background: var(--amarelo);
+    border: 2px solid #ffe56a;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 0 var(--amarelo-escuro), 0 0 0 2px #1a1200;
+    transition: transform .08s, box-shadow .08s;
+}
+
+.btn-pixel:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 var(--amarelo-escuro), 0 0 0 2px #1a1200;
+}
+/* ===== ESCONDER O BOTAO NO DESKTOP ===== */
+
+.burguer {
+    display: none;
+}
+/* ===== CONTEÚDO DA PAGINA QUE VAI HERDAR ===== */
+
+.container {
+    max-width: 1280px; 
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+/* ===== RESPONSIVIDADE MOBILE, FAZER MAIS DETALHADO DEPOIS===== */
+
+@media (max-width: 900px) {
+    .nav-interno {
+        padding: 0 16px;
+        height: 64px;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+        margin-right: 0;
+    }
+
+    .burguer {
+        display: grid;
+    }
+
+    .menu {
+        display: none;
+        position: fixed;
+        inset: 64px 0 0 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 16px;
+        background: var(--fundo);
+        overflow-y: auto;
+    }
+
+    .nav-container.menu-open .menu {
+        display: flex;
+    }
+
+    .btn-menu,
+    .menu-link {
+        width: 100%;
+        justify-content: space-between;
+        height: 56px;
+    }
+
+    .dropdown {
+        position: static;
+        display: none;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        min-width: 0;
+        border: 0;
+        box-shadow: none;
+        padding: 0 0 8px 12px;
+        margin-left: 16px;
+        border-left: 2px solid var(--linha);
+    }
+
+    .item.open .dropdown {
+        display: block;
+    }
+
+    .acoes {
+        gap: 8px;
+    }
+
+    .btn-pixel {
+        font-size: 16px;
+        padding: 8px 14px;
+    }
+
+    .avatar {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+}

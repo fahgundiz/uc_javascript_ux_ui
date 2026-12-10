@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+
+{% block title %}
+Usuários
+{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{url_for('static', filename='css/usuarios.css')}}">
+{% endblock %}
+
+{% block content %}
+    <div class="usuarios-container">
+        <div class="usuarios-header">
+            <h1>Usuários</h1>
+            <a href="{{url_for('cadastrar_usuario')}}" class="btn-novo-usuario"> + Novo usuário</a>
+            <a href="{{url_for('usuarios_excel')}}" class="btn-excel">Exportar Excel</a>
+            <a href="{{url_for('usuarios_pdf')}}" class="btn-pdf">Exportar PDF</a>
+        </div>
+
+        <div class="usuarios-grid">
+            {% for usuario in usuarios %}
+                <div class="usuario-card">
+                        <img src="{{url_for('imagem_perfil')}}" class="usuario-avatar" alt="Foto de perfil">
+
+                    
+                    <h2> {{usuario[1]}} </h2>
+                    
+                    <p class="usuario-info">
+                        <strong>Nascimento:</strong>
+                        {{usuario[2]}}
+                    </p>
+                    <span class="
+                        usuario-perfil
+                        {% if usuario[3] == 'administrador' %}
+                            administrador
+                        {% endif %}
+                        "
+                    >
+                        {% if usuario[3] == 'administrador' %}
+                            Administrador
+                        {% else %}
+                            Usuário
+                        {% endif %}
+                    </span>
+
+                    <div class="usuario-acoes">
+                        <a href="{{url_for('editar_usuario', usuario_id=usuario[0])}}" class="btn-editar">Editar</a>
+                        <!-- Somente permite excluir o usuario se o id for diferente do seu -->
+                        {% if usuario[0] != session.get('usuario_id') %}
+                            <form 
+                                action="{{url_for('excluir_usuario',usuario_id=usuario[0])}}"
+                                method="POST",
+                                class="form-excluir"
+                            >
+                                <button class="btn-excluir" type="submit">Excluir</button>
+                                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                            </form>
+                        {% endif %}
+                    </div>
+                </div>
+            {% else %}
+                <p>Nenhum usuário encontrado</p>
+            {% endfor %}
+        </div>
+        {% if erro %}
+            <p>Erro: {{erro}} </p>
+        {% endif %}
+    </div>
+{% endblock %}

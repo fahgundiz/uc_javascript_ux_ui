@@ -1,0 +1,149 @@
+/*  ====== CADASTRAR USUARIOS ====== */
+.usuario-cabecalho {
+    text-align: center;
+    font-family: var(--fonte);
+}
+.usuario-cabecalho h1 {
+    font-size: 3rem;
+}
+.usuario-form {
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    background-color: var(--fundo);
+    padding: 30px;
+    border: 1px solid var(--mutado);
+    border-radius: 12px;
+}
+
+
+.usuario-form label {
+    display: block;
+    margin-bottom: 7px;
+    margin-top: 7px;
+    font-weight: bold;
+    color: var(--branco);
+    font-family: var(--fonte-2);
+}
+
+.usuario-form input,
+.usuario-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+    background-color: var(--ativo)
+}
+
+.usuario-form input:focus,
+.usuario-form select:focus {
+    outline: none;
+    border-color: var(--acento);
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.15);
+}
+
+.usuario-botoes {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn-cancelar {
+    display: inline-block;
+    text-decoration: none;
+    font-family: var(--fonte);
+    font-weight: 700;
+    font-size: 20px;
+    color: #1a1200;
+    background: var(--mutado);
+    border: 2px solid #858b9c;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #858b9c, 0 0 0 2px #1a1200;
+    transition: transform .08s, box-shadow .08s;
+}
+
+.btn-cancelar:active {
+    transform: translateY(3px);
+    box-shadow: 0 #858b9c 1px 0 , 0 0 0 2px #1a1200;
+}
+
+/* .usuario-erro {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 12px;
+    border-radius: 7px;
+    background-color: #fdecea;
+    color: #1a1200;
+    text-align: center;
+    z-index: 300;
+} */
+.usuario-erro {
+  position: relative;
+  max-width: 300px;
+  margin: 20px auto;
+  padding: 0;
+  background-color: #c8c8c8;
+  color: #1a1200;
+  text-align: center;
+  z-index: 300;
+
+  /* fonte pixelada (veja a observação abaixo) */
+  font-family: var(--fonte);
+  font-size: 12px;
+  line-height: 1.6;
+
+  /* borda azul + contorno preto em "degraus", sem border-radius */
+  border: 4px solid #2f55a8;
+  box-shadow:
+    0 0 0 4px #000,          /* contorno preto */
+    4px 4px 0 4px #000;      /* leve sombra pixelada */
+  image-rendering: pixelated;
+
+  /* barra de título */
+  padding-top: 40px;
+  background-image: linear-gradient(#2f55a8, #2f55a8);
+  background-repeat: no-repeat;
+  background-size: 100% 36px;
+}
+
+/* Título "Error" na barra azul */
+.usuario-erro::before {
+  content: "Error";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 36px;
+  line-height: 36px;
+  padding-left: 12px;
+  color: #d9d9d9;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Botão vermelho com X */
+.usuario-erro::after {
+  content: "✕";
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+  background-color: #e0201f;
+  border: 3px solid #d9d9d9;
+  color: #fff;
+  font-size: 14px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Texto dentro da caixa cinza */
+.usuario-erro > * {
+  margin: 0;
+  padding: 16px 20px;
+}

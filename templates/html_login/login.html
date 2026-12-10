@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='/css/login.css')}}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <h1>Faça o login</h1>
+    </header>
+    <main>
+        <section class="container-login">
+            <form action="{{url_for('entrar')}}" method="POST">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+                <legend>Formulário de login</legend>
+                <fieldset>
+
+                    <div class="input-box">
+                        <label for="usuario" class="sr-only">Usuário</label>
+                        <input type="text" id="usuario" name="usuario" placeholder="Digite seu usuário" required>
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                   
+                    <div class="input-box">
+                        <label for="senha" class="sr-only">Senha:</label>
+                        <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    
+                </fieldset>
+
+                <button type="submit" class="btn">Entrar</button>
+                <a href="/cadastro" class="btn-cadastrar">Cadastrar</a>
+                
+                {% if erro %}
+                <p style="color: red;"> {{erro}} </p>
+                {% endif %}
+                
+                <div class="sucesso">
+                    {% if sucesso %}
+                    <p style="color:green; text-align:center;">{{ sucesso }}</p>
+                    {% endif %}  
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copyDesenvolvido por Gabriel Fagundes 2026; Todos os direitos reservados</p>
+    </footer>
+</body>
+
+</html>
