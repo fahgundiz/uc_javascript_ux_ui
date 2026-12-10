@@ -1,0 +1,36 @@
+label {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+input {
+    padding: 10px 12px;
+    width: 50%;
+    font-size: 1rem;
+    outline: none;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: border-color .2s ease;
+}
+input:focus-visible {
+    outline: none;
+}
+.exercicio {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#cadastrar {
+    display: inline-block;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 12px;
+    width: 50%;
+    font-size: 0.95rem;
+    font-weight: 600;
+    background-color: var(--amarelo);
+    transition: background-color .2s ease;
+    color: var(--fundo);
+}
+#cadastrar:hover {
+    background-color: var(--amarelo-escuro);
+}
