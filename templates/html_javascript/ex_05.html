@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}
+    Exercício 05 - Cadastro de estudantes
+{% endblock %}
+{% block styles %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/ex_01.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/cadastro_produto.css')}}">
+{% endblock %}
+
+{% block content %}
+    <div class="exercicios-container">
+        <div class="exercicio">
+            <h1>Exercício 05</h1>
+            <p>Crie uma funcionalidade de cadastro de estudantes utilizando HTML e JavaScript 
+                dentro do projeto Flask. A página deverá possuir campos para informar o nome do 
+                estudante, a idade, o curso e a instituição de ensino. Crie um arquivo chamado 
+                cadastro_estudantes.js para desenvolver a funcionalidade. Utilize variáveis para 
+                armazenar as informações digitadas, organize os dados em um objeto JavaScript e 
+                apresente todas as informações na página após o usuário clicar no botão de 
+                cadastro. Utilize const e let adequadamente, respeitando as características de 
+                cada palavra-chave. </p>
+        </div>
+        <div class="exercicio">
+            <h1>Cadastro do estudante</h1>
+            <label for="nome">Nome do estudante:</label>
+            <input type="text" placeholder="João dos venenos" id="nome">
+            
+            <label for="idade">Idade:</label>
+            <input type="number" placeholder="18" id="idade">
+
+            <label for="curso">Curso:</label>
+            <input type="text" placeholder="Técnico e Desenvolvimento de sistemas" id="curso">
+            
+            <label for="instituicao">Instituição de ensino:</label>
+            <input type="text" placeholder="Senac tech" id="instituicao">
+
+            <button id="cadastrar">Salvar</button>
+
+            
+        </div>
+        <div class="exercicio">
+            <p id="resultado"></p>
+        </div>
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/cadastro_estudante.js')}}" defer></script>
+
+{% endblock %}
