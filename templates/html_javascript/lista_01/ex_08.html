@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}
+    Exercício 08 - Calculo de informações
+{% endblock %}
+{% block styles %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/lista_01/ex_01.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/lista_01/cadastro_produto.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/lista_01/perfil_usuario.css')}}">
+{% endblock %}
+
+{% block content %}
+    <div class="exercicios-container">
+        <div class="exercicio">
+            <h1>Exercício 08</h1>
+            <p>Desenvolva uma funcionalidade de cadastro de informações pessoais utilizando 
+                HTML e JavaScript dentro do projeto Flask. A página deverá possuir campos para 
+                informar o nome, a idade, a cidade, o telefone e o e-mail do usuário. Crie um 
+                arquivo chamado informacoes_pessoais.js para desenvolver a funcionalidade. 
+                Utilize variáveis para armazenar os dados, escolha adequadamente entre let e 
+                const e apresente as informações cadastradas na página após o usuário clicar no 
+                botão. Organize os dados utilizando um objeto JavaScript.
+                </p>
+        </div>
+        <div class="exercicio">
+            <h1>Calculo de informações pessoais</h1>
+
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Gabriel">
+
+            <label for="idade">Idade:</label>
+            <input type="number" placeholder="18" id="idade">
+
+            <label for="cidade">Cidade:</label>
+            <input type="text" placeholder="Porto alegre" id="cidade">
+
+            <label for="telefone">Telefone:</label>
+            <input type="number" placeholder="51 999999999" id="telefone">
+
+            <label for="email">E-mail:</label>
+            <input type="text" placeholder="senac@hotmail.com" id="email">
+
+
+
+
+
+
+
+            <button id="cadastrar">Cadastrar</button>
+
+            
+        </div>
+        <div class="exercicio">
+            <p id="resultado"></p>
+        </div>
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/lista_01/informacoes_pessoais.js')}}" defer></script>
+
+{% endblock %}

@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}
+    Exercício 07 - Calculo de salário
+{% endblock %}
+{% block styles %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/lista_01/ex_01.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/lista_01/cadastro_produto.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/lista_01/perfil_usuario.css')}}">
+{% endblock %}
+
+{% block content %}
+    <div class="exercicios-container">
+        <div class="exercicio">
+            <h1>Exercício 07</h1>
+            <p>Crie uma funcionalidade de cálculo de salário utilizando HTML e JavaScript dentro 
+                do projeto Flask. A página deverá possuir campos para informar o nome do 
+                funcionário, o salário atual e o percentual de aumento salarial. Crie um arquivo 
+                chamado calculo_salario.js para desenvolver a funcionalidade. Utilize variáveis 
+                para armazenar as informações digitadas, calcule o valor do aumento e o novo 
+                salário do funcionário. Apresente o nome, o valor do aumento e o salário 
+                atualizado diretamente na página utilizando JavaScript. 
+                </p>
+        </div>
+        <div class="exercicio">
+            <h1>Calculo de salário</h1>
+
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Gabriel">
+
+            <label for="salario">Salário atual (R$):</label>
+            <input type="number" placeholder="1000" id="salario">
+
+            <label for="aumento">Aumento (%):</label>
+            <input type="number" placeholder="12" id="aumento">
+
+
+
+
+
+            <button id="cadastrar">Calcular salário</button>
+
+            
+        </div>
+        <div class="exercicio">
+            <p id="resultado"></p>
+        </div>
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/calculo_salario.js')}}" defer></script>
+
+{% endblock %}
