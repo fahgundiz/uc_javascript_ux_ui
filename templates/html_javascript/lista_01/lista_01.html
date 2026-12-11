@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}
+    Lista 01 - Exercícios variáveis 
+{% endblock %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_01/lista_01.css') }}">
+{% endblock %}
+
+
+{% block content %}
+    <div class="exercicios-container">
+        <ul id="ul-container">
+            <li><a href="{{url_for('lista_01_ex_01')}}">Exercício 01: Declarar variáveis e console.log </a></li>
+            <li><a href="{{url_for('lista_01_ex_02')}}">Exercício 02: Variável let e const</a></li>
+            <li><a href="{{url_for('lista_01_ex_03')}}">Exercício 03: Operador typeof</a></li>
+            <li><a href="{{url_for('lista_01_ex_04')}}">Exercício 04: Cadastro de produto</a></li>
+            <li><a href="{{url_for('lista_01_ex_05')}}">Exercício 05: Cadastro de estudante </a></li>
+            <li><a href="{{url_for('lista_01_ex_06')}}">Exercício 06: Perfil de usuário e typeof</a></li>
+            <li><a href="{{url_for('lista_01_ex_07')}}">Exercício 07: Calcular salário</a></li>
+            <li><a href="{{url_for('lista_01_ex_08')}}">Exercício 08: Cadastro usuário e objeto</a></li>
+</ul>
+        
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/lista_01/lista_01.js')}}" defer></script>
+{% endblock %}

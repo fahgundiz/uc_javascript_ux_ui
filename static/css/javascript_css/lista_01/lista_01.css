@@ -1,0 +1,22 @@
+#ul-container {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#ul-container li {
+    display: inline-block;
+}
+#ul-container li a {
+    display: block; /* faz o padding inteiro ser clicavel */ 
+    padding: 10px 16px;
+    text-decoration: none;
+    color: #ccc;
+    font-weight: 600;
+    transition: color;
+    font-size: 1.3rem;
+}
+
+#ul-container li a:hover, #ul-container li a:focus {
+    color: var(--amarelo);
+}

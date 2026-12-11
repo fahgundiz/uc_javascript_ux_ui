@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}
+    Lista 02 - Operadores
+{% endblock %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_01/lista_01.css') }}">
+{% endblock %}
+
+
+{% block content %}
+    <div class="exercicios-container">
+        <ul id="ul-container">
+            <li><a href="{{url_for('lista_02_ex_01')}}">Exercício 01: Declarar variáveis e console.log </a></li>
+
+</ul>
+        
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/lista_01/lista_01.js')}}" defer></script>
+{% endblock %}

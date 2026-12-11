@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}
+    Exercício 01 - Operadores aritméticos
+{% endblock %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_01/ex_01.css') }}">
+{% endblock %}
+
+
+{% block content %}
+    <div class="exercicios-container">
+        <div class="exercicio">
+            <h1>Exercício 01</h1>
+            <p>Crie um programa em JavaScript que declare duas variáveis numéricas e
+armazene valores diferentes em cada uma delas. Em seguida, utilize os
+operadores aritméticos para realizar as operações de adição, subtração,
+multiplicação, divisão, resto da divisão e exponenciação.
+Utilize console.log() para apresentar os valores utilizados e os resultados de cada
+operação. Ao finalizar, identifique a finalidade de cada operador aritmético
+utilizado.</p>
+        </div>
+
+        
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/lista_01/ex_01.js')}}" defer></script>
+{% endblock %}
