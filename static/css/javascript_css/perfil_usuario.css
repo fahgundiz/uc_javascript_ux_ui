@@ -1,0 +1,12 @@
+#resultado #erro {
+    color: red;
+    font-weight: 600;
+}   
+#resultado #correto {
+    color: green;
+    font-weight: 600;
+}
+#resultado #texto {
+    color: #ccc;
+    font-weight: 600;
+}

@@ -5,6 +5,7 @@
 {% block styles %}
     <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/ex_01.css')}}">
     <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/cadastro_produto.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='css/javascript_css/perfil_usuario.css')}}">
 {% endblock %}
 
 {% block content %}
@@ -26,13 +27,13 @@ addEventListener() para capturar o evento de clique do botão.</p>
             <input type="text" id="nome" placeholder="Digite seu nome completo">
 
             <label for="idade">Idade:</label>
-            <input type="number" placeholder="Digite sua idade">
+            <input type="number" placeholder="Digite sua idade" id="idade">
 
             <label for="cidade">Cidade:</label>
-            <input type="text" placeholder="Digite sua cidade">
+            <input type="text" placeholder="Digite sua cidade" id="cidade">
 
             <label for="profissao">Profissão:</label>
-            <input type="text" placeholder="Digite sua profissão">
+            <input type="text" placeholder="Digite sua profissão" id="profissao">
 
 
 
