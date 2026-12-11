@@ -12,24 +12,36 @@ const resultado = document.getElementById("resultado");
 //botao aciona
 btnCadastro.addEventListener("click", function(){
     //Pegar os valores dos campos
-    const nome = nomeImput.value.trim();
-    const idadeTexto = idadeImput.value.trim();
-    const cidade = cidadeImput.value.trim();
-    const telefone = telefoneImput.value.trim();
-    const email = emailImput.value.trim();
+    const nomeUsuario = nomeImput.value.trim();
+    const idadeTextoUsuario = idadeImput.value.trim();
+    const cidadeUsuario = cidadeImput.value.trim();
+    const telefoneUsuario = telefoneImput.value.trim();
+    const emailUsuario = emailImput.value.trim();
 
     //Verifica se os campos foram preenchidos
-    if (nome == "" || idadeTexto == "" || cidade == "" || telefone == "" || email == "") {
+    if (nomeUsuario == "" || idadeTextoUsuario == "" || cidadeUsuario == "" || telefoneUsuario == "" || emailUsuario == "") {
         resultado.innerHTML = "<p id='erro'>Erro: preencha todos os campos! </p>"
         return;
     }
     
     //Converter os dados que precisam ser passados para numero
-    const idade = Number(idadeTexto);
+    const idadeUsuario = Number(idadeTextoUsuario);
 
     //Organizar os dados num objeto (dicionário em python)
     const usuario = {
-        nome:  
+        nome:  nomeUsuario,
+        idade: idadeUsuario,
+        cidade: cidadeUsuario,
+        telefone: telefoneUsuario,
+        email: emailUsuario
     }
+    //Mostrar o objeto 
+
+    resultado.innerHTML = `<p id='correto'> Objeto Usuário: </p>`;
+    resultado.innerHTML += `<p id='texto'>Nome: ${usuario.nome} <p>`;
+    resultado.innerHTML += `<p id='texto'>Idade: ${usuario.idade} <p>`;
+    resultado.innerHTML += `<p id='texto'>Cidade: ${usuario.cidade} <p>`;
+    resultado.innerHTML += `<p id='texto'>Telefone: ${usuario.telefone} <p>`;
+    resultado.innerHTML += `<p id='texto'>E-mail: ${usuario.email} <p>`;
 
 })
