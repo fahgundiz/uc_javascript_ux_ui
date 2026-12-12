@@ -1,30 +1,56 @@
 {% extends "base.html" %}
 {% block title %}
-    Exercício 01 - Operadores aritméticos
+Exercício 01 - Operadores aritméticos
 {% endblock %}
 
 {% block styles %}
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_01/ex_01.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_02/base_javascript.css') }}">
 {% endblock %}
 
 
 {% block content %}
-    <div class="exercicios-container">
-        <div class="exercicio">
-            <h1>Exercício 01</h1>
-            <p>Crie um programa em JavaScript que declare duas variáveis numéricas e
-armazene valores diferentes em cada uma delas. Em seguida, utilize os
-operadores aritméticos para realizar as operações de adição, subtração,
-multiplicação, divisão, resto da divisão e exponenciação.
-Utilize console.log() para apresentar os valores utilizados e os resultados de cada
-operação. Ao finalizar, identifique a finalidade de cada operador aritmético
-utilizado.</p>
+<div class="exercicios-container">
+    <div class="exercicio">
+        <h1>Exercício 01</h1>
+        <p>Crie um programa em JavaScript que declare duas variáveis numéricas e
+            armazene valores diferentes em cada uma delas. Em seguida, utilize os
+            operadores aritméticos para realizar as operações de adição, subtração,
+            multiplicação, divisão, resto da divisão e exponenciação.
+            Utilize console.log() para apresentar os valores utilizados e os resultados de cada
+            operação. Ao finalizar, identifique a finalidade de cada operador aritmético
+            utilizado.</p>
+    </div>
+
+    <div class="exercicio">
+        <h1>Operadores aritméticos</h1>
+
+        <label for="numero1">Número 1:</label>
+        <input type="number" placeholder="2" id="numero1">
+
+        <label for="numero2">Número 2:</label>
+        <input type="number" placeholder="2" id="numero2">
+
+        <div class="select-container">
+            <label for="operador">Escolha o operador</label>
+            <select name="operador" id="operador">
+                <option value="" disabled selected>Selecione um operador</option>
+                <option value="+">+</option>
+                <option value="-">-</option>
+                <option value="*">*</option>
+                <option value="/">/</option>
+            </select>
         </div>
 
-        
+        <button id="calcular">Calcular</button>
+
     </div>
+    <div id="resultado" class="resultado">
+
+    </div>
+
+</div>
 {% endblock %}
 
 {% block script %}
-    <script src="{{url_for('static', filename='js/fundamentos/lista_01/ex_01.js')}}" defer></script>
+<script src="{{url_for('static', filename='js/fundamentos/lista_02/ex_01.js')}}" defer></script>
 {% endblock %}
