@@ -17,6 +17,7 @@ class JavaScriptController(BaseController):
             ('/javascript/lista_02/lista_02.html','lista_javascript_02', self.proteger_rota(self.lista_javascript_02)),
 
             ('/javascript/lista_02/ex_01.html', 'lista_02_ex_01', self.proteger_rota(self.lista_02_ex_01)),
+            ('/javascript/lista_02/ex_02.html', 'lista_02_ex_02', self.proteger_rota(self.lista_02_ex_02)),
 
         ]
 
@@ -58,6 +59,9 @@ class JavaScriptController(BaseController):
 
     def lista_02_ex_01(self):
         return self.renderizar("lista_02/ex_01.html")
+    
+    def lista_02_ex_02(self):
+        return self.renderizar("lista_02/ex_02.html")
     
     def renderizar(self,pagina):
         from flask import render_template

@@ -59,7 +59,7 @@ input:focus-visible {
 /* CAMPO SELECT */
 .select-container {
     position: relative;
-    width: 100%;
+    width: 50%;
 }
 .select-container select {
     width: 100%;
