@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}
-Exercício 02 - Operadores de atribuição simplificada
+Exercício 04 - Condições
 {% endblock %}
 
 {% block styles %}
@@ -11,46 +11,54 @@ Exercício 02 - Operadores de atribuição simplificada
 {% block content %}
 <div class="exercicios-container">
     <div class="exercicio">
-        <h1>Exercício 02</h1>
-        <p>Desenvolva um programa em JavaScript que declare uma variável para armazenar
-um valor numérico inicial. Em seguida, utilize os operadores de atribuição
-simplificada, como +=, -=, *=, /= e %= para modificar o valor armazenado na
-variável.
-Utilize console.log() para apresentar o valor inicial e o resultado após cada
-operação. Ao finalizar, explique a diferença entre utilizar o operador de atribuição
-simples (=) e os operadores de atribuição simplificada.</p>
+        <h1>Exercício 04</h1>
+        <p>Desenvolva um programa em JavaScript que declare variáveis para representar
+condições de um usuário, como idade, realização de cadastro e situação de
+aprovação.
+Utilize os operadores lógicos &&, || e ! para construir diferentes expressões
+lógicas. Apresente os resultados utilizando console.log() e explique como cada
+operador interfere no resultado das condiçõe</p>
     </div>
 
     <div class="exercicio">
-        <h1>Operadores de atribuição</h1>
+        <h1>Condições: idade >= 18 "operador" aprovado</h1>
 
-        <label for="numero1">Número 1:</label>
+        <label for="numero1">Idade:</label>
         <input type="number" placeholder="2" id="numero1">
 
         <div class="select-container">
-            <label for="operador">Escolha o operador</label>
+            <label for="operador">Escolha a condição</label>
             <select name="operador" id="operador">
                 <option value="" disabled selected>Selecione um operador de atribuição</option>
-                <option value="+=">+=</option>
-                <option value="-=">-=</option>
-                <option value="*=">*=</option>
-                <option value="/=">/=</option>
-                <option value="%=">%=</option>
+                <option value="&&">&&</option>
+                <option value="||">||</option>
+                <option value="!">!</option>
+
             </select>
         </div>
 
-        <label for="numero2">Número 2:</label>
-        <input type="number" placeholder="2" id="numero2">
+        <div class="select-container">
+            <label for="aprovado">Escolha o status de aprovado</label>
+            <select name="aprovado" id="aprovado">
+                <option value="" disabled selected>Selecione um status de aprovação</option>
+                <option value="true">Aprovado</option>
+                <option value="reprovado">Reprovado</option>
+            </select>
+        </div>
 
-
-
-        <button id="calcular">Calcular</button>
+        <button id="calcular">Verificar</button>
 
     </div>
     <div id="resultado" class="resultado">
 
     </div>
     <div class="exercicio" id="explicacao">
+        <h1>Operadores lógicos</h1>
+        <h2>Operador <strong>&&</strong></h2>
+        <p>Dentro de uma expressao, avalia da esquerda para direita e retorna</p>
+        <p>O promeiro valor falsy que encontrar ou o último valor se todos forem truthy</p>
+        <p>Dentro de if: entra se ambos as condicoes forem verdadeiras</p>
+        <p>Exemplo: if (maiorDeIdade > 18 && aprovado)</p>
 
     </div>
 
@@ -58,5 +66,5 @@ simples (=) e os operadores de atribuição simplificada.</p>
 {% endblock %}
 
 {% block script %}
-<script src="{{url_for('static', filename='js/fundamentos/lista_02/ex_02.js')}}" defer></script>
+<script src="{{url_for('static', filename='js/fundamentos/lista_02/ex_04.js')}}" defer></script>
 {% endblock %}
