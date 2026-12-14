@@ -18,6 +18,12 @@ class JavaScriptController(BaseController):
 
             ('/javascript/lista_02/ex_01.html', 'lista_02_ex_01', self.proteger_rota(self.lista_02_ex_01)),
             ('/javascript/lista_02/ex_02.html', 'lista_02_ex_02', self.proteger_rota(self.lista_02_ex_02)),
+            ('/javascript/lista_02/ex_03.html', 'lista_02_ex_03', self.proteger_rota(self.lista_02_ex_03)),
+            ('/javascript/lista_02/ex_04.html', 'lista_02_ex_04', self.proteger_rota(self.lista_02_ex_04)),
+            ('/javascript/lista_02/ex_05.html', 'lista_02_ex_05', self.proteger_rota(self.lista_02_ex_05)),
+            ('/javascript/lista_02/ex_06.html', 'lista_02_ex_06', self.proteger_rota(self.lista_02_ex_06)),
+            ('/javascript/lista_02/ex_07.html', 'lista_02_ex_07', self.proteger_rota(self.lista_02_ex_07)),
+            ('/javascript/lista_02/ex_08.html', 'lista_02_ex_08', self.proteger_rota(self.lista_02_ex_08)),
 
         ]
 
@@ -54,15 +60,32 @@ class JavaScriptController(BaseController):
     def lista_javascript_02(self):
         return self.renderizar("lista_02/lista_02.html")
     
-    def lista_01_ex_01(self):
-        return self.renderizar("lista_02/ex_01.html")
-
     def lista_02_ex_01(self):
         return self.renderizar("lista_02/ex_01.html")
-    
+
     def lista_02_ex_02(self):
         return self.renderizar("lista_02/ex_02.html")
     
+    def lista_02_ex_03(self):
+        return self.renderizar("lista_02/ex_03.html")
+
+    def lista_02_ex_04(self):
+        return self.renderizar("lista_02/ex_04.html")
+
+    def lista_02_ex_05(self):
+        return self.renderizar("lista_02/ex_05.html")
+
+    def lista_02_ex_06(self):
+        return self.renderizar("lista_02/ex_06.html")
+
+    def lista_02_ex_07(self):
+        return self.renderizar("lista_02/ex_07.html")
+
+    def lista_02_ex_08(self):
+        return self.renderizar("lista_02/ex_08.html")
+
+    
+    # ============= METODO PARA RENDERIZAR TEMPLATES =====================
     def renderizar(self,pagina):
         from flask import render_template
         return render_template(f"html_javascript/{pagina}")
