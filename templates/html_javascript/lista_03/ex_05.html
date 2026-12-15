@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}
-Exercício 01 - Operadores aritméticos
+Exercício 05 - Dias da semana
 {% endblock %}
 
 {% block styles %}
@@ -11,46 +11,36 @@ Exercício 01 - Operadores aritméticos
 {% block content %}
 <div class="exercicios-container">
     <div class="exercicio">
-        <h1>Exercício 01</h1>
-        <p>Crie um programa em JavaScript que declare duas variáveis numéricas e
-            armazene valores diferentes em cada uma delas. Em seguida, utilize os
-            operadores aritméticos para realizar as operações de adição, subtração,
-            multiplicação, divisão, resto da divisão e exponenciação.
-            Utilize console.log() para apresentar os valores utilizados e os resultados de cada
-            operação. Ao finalizar, identifique a finalidade de cada operador aritmético
-            utilizado.</p>
+        <h1>Exercício 05</h1>
+        <p>Crie um programa em JavaScript que declare uma variável para armazenar um 
+            número inteiro correspondente a um dia da semana. 
+            Utilize a estrutura condicional switch para identificar o dia correspondente ao 
+            número informado, considerando que o valor 1 representa domingo, o valor 2 
+            representa segunda-feira e assim sucessivamente até o valor 7, que representa 
+            sábado. 
+            Utilize o comando break para interromper a execução após encontrar o caso 
+            correspondente. 
+            Utilize também o bloco default para apresentar uma mensagem quando o número 
+            informado não corresponder a nenhum dia da semana. 
+            Apresente o número informado e o dia correspondente utilizando console.log(). </p>
     </div>
 
     <div class="exercicio">
-        <h1>Operadores aritméticos</h1>
+        <h1>Dia da semana</h1>
 
-        <label for="numero1">Número 1:</label>
-        <input type="number" placeholder="2" id="numero1">
+        <label for="dia">Digite um número de 1 a 7:</label>
+        <input type="number" placeholder="1" id="dia">
 
-        <label for="numero2">Número 2:</label>
-        <input type="number" placeholder="2" id="numero2">
-
-        <div class="select-container">
-            <label for="operador">Escolha o operador</label>
-            <select name="operador" id="operador">
-                <option value="" disabled selected>Selecione um operador</option>
-                <option value="+">+</option>
-                <option value="-">-</option>
-                <option value="*">*</option>
-                <option value="/">/</option>
-            </select>
-        </div>
-
-        <button id="calcular">Calcular</button>
+        <button id="calcular">Verificar</button>
 
     </div>
     <div id="resultado" class="resultado">
-
+        <h1>Resultado aparece aqui</h1>
     </div>
 
 </div>
 {% endblock %}
 
 {% block script %}
-<script src="{{url_for('static', filename='js/fundamentos/lista_02/ex_01.js')}}" defer></script>
+<script src="{{url_for('static', filename='js/fundamentos/lista_03/ex_05.js')}}" defer></script>
 {% endblock %}

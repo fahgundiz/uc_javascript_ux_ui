@@ -26,14 +26,14 @@ Exercício 04 - idade, cadastro e bloqueio de conta
     </div>
 
     <div class="exercicio">
-        <h1>Campos</h1>
+        <h1>Verificação idade, conta e cadastro</h1>
 
         <label for="idade">Digite sua idade:</label>
         <input type="number" placeholder="18" id="idade">
 
         <div class="select-container">
-            <label for="operador">Realizou cadastro?</label>
-            <select name="operador" id="operador">
+            <label for="cadastro">Realizou cadastro:</label>
+            <select name="cadastro" id="cadastro">
                 <option value="" disabled selected>Selecione uma opção</option>
                 <option value="true">Sim</option>
                 <option value="false">Não</option>
@@ -41,11 +41,21 @@ Exercício 04 - idade, cadastro e bloqueio de conta
             </select>
         </div>
 
-        <button id="calcular">Calcular</button>
+        <div class="select-container">
+            <label for="conta">Conta bloqueada</label>
+            <select name="conta" id="conta">
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="true">Sim</option>
+                <option value="false">Não</option>
+
+            </select>
+        </div>
+
+        <button id="calcular">Verificar</button>
 
     </div>
     <div id="resultado" class="resultado">
-
+        <h1>Resultado aparece aqui</h1>
     </div>
 
 </div>

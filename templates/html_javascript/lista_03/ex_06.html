@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}
-Exercício 01 - Operadores aritméticos
+Exercício 06 - Idade e ingresso
 {% endblock %}
 
 {% block styles %}
@@ -11,46 +11,45 @@ Exercício 01 - Operadores aritméticos
 {% block content %}
 <div class="exercicios-container">
     <div class="exercicio">
-        <h1>Exercício 01</h1>
-        <p>Crie um programa em JavaScript que declare duas variáveis numéricas e
-            armazene valores diferentes em cada uma delas. Em seguida, utilize os
-            operadores aritméticos para realizar as operações de adição, subtração,
-            multiplicação, divisão, resto da divisão e exponenciação.
-            Utilize console.log() para apresentar os valores utilizados e os resultados de cada
-            operação. Ao finalizar, identifique a finalidade de cada operador aritmético
-            utilizado.</p>
+        <h1>Exercício 06</h1>
+        <p>Desenvolva um programa em JavaScript que declare duas variáveis para 
+            representar a idade de uma pessoa e a existência de um ingresso. 
+            Utilize o operador lógico && em conjunto com uma estrutura condicional if para 
+            verificar se a pessoa possui idade igual ou superior a 18 anos e também possui 
+            ingresso. 
+            Caso as duas condições sejam verdadeiras, apresente a mensagem "Entrada 
+            permitida". 
+            Caso contrário, apresente a mensagem "Entrada negada". 
+            Utilize console.log() para apresentar os valores das variáveis e o resultado da 
+            verificação.  </p>
     </div>
 
     <div class="exercicio">
-        <h1>Operadores aritméticos</h1>
+        <h1>Verificação idade e ingresso</h1>
 
-        <label for="numero1">Número 1:</label>
-        <input type="number" placeholder="2" id="numero1">
-
-        <label for="numero2">Número 2:</label>
-        <input type="number" placeholder="2" id="numero2">
+        <label for="idade">Digite sua idade:</label>
+        <input type="number" placeholder="18" id="idade">
 
         <div class="select-container">
-            <label for="operador">Escolha o operador</label>
-            <select name="operador" id="operador">
-                <option value="" disabled selected>Selecione um operador</option>
-                <option value="+">+</option>
-                <option value="-">-</option>
-                <option value="*">*</option>
-                <option value="/">/</option>
+            <label for="conta">Possui ingresso</label>
+            <select name="conta" id="conta">
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="true">Sim</option>
+                <option value="false">Não</option>
+
             </select>
         </div>
 
-        <button id="calcular">Calcular</button>
+        <button id="calcular">Verificar</button>
 
     </div>
     <div id="resultado" class="resultado">
-
+        <h1>Resultado aparece aqui</h1>
     </div>
 
 </div>
 {% endblock %}
 
 {% block script %}
-<script src="{{url_for('static', filename='js/fundamentos/lista_02/ex_01.js')}}" defer></script>
+<script src="{{url_for('static', filename='js/fundamentos/lista_03/ex_06.js')}}" defer></script>
 {% endblock %}
