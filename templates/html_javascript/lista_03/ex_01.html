@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}
+Exercício 01 - Operadores aritméticos
+{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_02/base_javascript.css') }}">
+{% endblock %}
+
+
+{% block content %}
+<div class="exercicios-container">
+    <div class="exercicio">
+        <h1>Exercício 01</h1>
+        <p>Crie um programa em JavaScript que declare uma variável para armazenar a idade 
+            de uma pessoa. 
+            Utilize a estrutura condicional if para verificar se a idade é igual ou superior a 18 
+            anos. 
+            Utilize console.log() para apresentar a idade informada e uma mensagem 
+            indicando se a pessoa é maior de idade. 
+            Em seguida, modifique o valor da variável e execute novamente o programa para 
+            verificar o comportamento quando a condição for verdadeira e quando for falsa. 
+            </p>
+    </div>
+
+    <div class="exercicio">
+        <h1>Verificar idade</h1>
+
+        <label for="idade">Digite a idade: </label>
+        <input type="number" placeholder="2" id="idade">
+
+
+
+        <button id="calcular">Verificar</button>
+
+    </div>
+    <div id="resultado" class="resultado">
+
+    </div>
+
+</div>
+{% endblock %}
+
+{% block script %}
+<script src="{{url_for('static', filename='js/fundamentos/lista_03/ex_01.js')}}" defer></script>
+{% endblock %}
