@@ -1,3 +1,21 @@
+//Salvar as variáveis
+const idadeInput = document.getElementById("idade");
+const ingressoInput = document.getElementById("conta");
+
+const btnVerificar = document.getElementById("calcular");
+
+const resultado = document.getElementById("resultado");
+
+// QUando o botao for clicado
+btnVerificar.addEventListener("click", function (){
+    //Converter os valores das variáveis
+    const idadeString = idadeInput.value.trim();
+    const ingresso = ingressoInput.value.trim();
+
+    //adicionar verificar se os campos estao preenchidos
+})
+
+
 /* <div class="exercicio">
 <h1>Verificação idade e ingresso</h1>
 
