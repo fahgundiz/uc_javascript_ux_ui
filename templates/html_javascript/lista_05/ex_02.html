@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}
+Exercício 02 - Calcular média
+{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_02/base_javascript.css') }}">
+{% endblock %}
+
+
+{% block content %}
+<div class="exercicios-container">
+    <div class="exercicio">
+        <h1>Exercício 02</h1>
+        <p>Desenvolva uma página HTML que permita calcular a média de um estudante.
+A página deverá possuir campos para informar o nome do estudante e duas notas,
+além de um botão para realizar o cálculo.
+Crie um arquivo chamado calcular_media.js para desenvolver a funcionalidade.
+Declare uma função chamada calcularMedia, que deverá receber duas notas
+como parâmetros, calcular a média aritmética e retornar o resultado.
+Em seguida, declare uma função chamada verificarSituacao, responsável por
+receber a média e retornar uma mensagem informando se o estudante foi
+aprovado ou reprovado, considerando média igual ou superior a 7.
+Utilize addEventListener() para capturar o evento de clique do botão.
+Apresente diretamente na página o nome do estudante, as notas informadas, a
+média calculada e sua situação final.
+
+            </p>
+    </div>
+
+    <div class="exercicio">
+        <h1>Verificação de aprovação de estudante</h1>
+
+        <label for="nome">Nome: </label>
+        <input type="text" placeholder="Gabriel" id="nome">
+        
+        <label for="nota1">Nota 1:</label>
+        <input type="number" placeholder="10" id="nota1">
+
+        <label for="nota2">Nota 2:</label>
+        <input type="number" placeholder="10" id="nota2">
+        
+
+        <button id="calcular">Calcular</button>
+
+    </div>
+    <div id="resultado" class="resultado">
+
+    </div>
+
+{% endblock %}
+
+{% block script %}
+<script src="{{url_for('static', filename='js/fundamentos/lista_05/ex_02.js')}}" defer></script>
+{% endblock %}

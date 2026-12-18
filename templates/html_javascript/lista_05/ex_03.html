@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}
+Exercício 03 - Nota estudante
+{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_02/base_javascript.css') }}">
+{% endblock %}
+
+
+{% block content %}
+<div class="exercicios-container">
+    <div class="exercicio">
+        <h1>Exercício 03</h1>
+        <p>Crie um programa em JavaScript que declare uma variável para armazenar a nota 
+            de um estudante. 
+            Utilize a estrutura condicional if, else if e else para classificar a nota de acordo 
+            com seu valor. 
+            Considere que notas iguais ou superiores a 9 representam um desempenho 
+            excelente, notas iguais ou superiores a 7 representam aprovação, notas iguais ou 
+            superiores a 5 indicam recuperação e notas inferiores a 5 representam 
+            reprovação. 
+            Utilize console.log() para apresentar a nota informada e sua respectiva 
+            classificação. 
+            Realize testes utilizando diferentes notas para verificar todas as possibilidades.</p>
+    </div>
+
+    <div class="exercicio">
+        <h1>Verificar nota do estudante</h1>
+
+        <label for="nota">Nota:</label>
+        <input type="number" placeholder="10" id="nota">
+
+        <button id="calcular">Calcular</button>
+
+    </div>
+    <div id="resultado" class="resultado">
+
+    </div>
+
+
+</div>
+{% endblock %}
+
+{% block script %}
+<script src="{{url_for('static', filename='js/fundamentos/lista_03/ex_03.js')}}" defer></script>
+{% endblock %}

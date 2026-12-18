@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}
+Exercício 04 - idade, cadastro e bloqueio de conta
+{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_02/base_javascript.css') }}">
+{% endblock %}
+
+
+{% block content %}
+<div class="exercicios-container">
+    <div class="exercicio">
+        <h1>Exercício 04</h1>
+        <p>Desenvolva um programa em JavaScript que declare variáveis para representar as 
+            informações de um usuário, como idade, realização de cadastro e situação de 
+            bloqueio da conta. 
+            Utilize estruturas condicionais aninhadas para realizar as verificações 
+            necessárias. 
+            Primeiramente, verifique se o usuário possui idade igual ou superior a 18 anos. 
+            Caso essa condição seja verdadeira, verifique se o usuário realizou o cadastro. 
+            Caso o cadastro tenha sido realizado, verifique se a conta está bloqueada. 
+            Apresente mensagens diferentes para cada situação identificada, indicando se o 
+            acesso foi permitido ou negado e o motivo correspondente. 
+            Utilize console.log() para apresentar os resultados. </p>
+    </div>
+
+    <div class="exercicio">
+        <h1>Verificação idade, conta e cadastro</h1>
+
+        <label for="idade">Digite sua idade:</label>
+        <input type="number" placeholder="18" id="idade">
+
+        <div class="select-container">
+            <label for="cadastro">Realizou cadastro:</label>
+            <select name="cadastro" id="cadastro">
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="true">Sim</option>
+                <option value="false">Não</option>
+
+            </select>
+        </div>
+
+        <div class="select-container">
+            <label for="conta">Conta bloqueada</label>
+            <select name="conta" id="conta">
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="true">Sim</option>
+                <option value="false">Não</option>
+
+            </select>
+        </div>
+
+        <button id="calcular">Verificar</button>
+
+    </div>
+    <div id="resultado" class="resultado">
+        <h1>Resultado aparece aqui</h1>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block script %}
+<script src="{{url_for('static', filename='js/fundamentos/lista_03/ex_04.js')}}" defer></script>
+{% endblock %}

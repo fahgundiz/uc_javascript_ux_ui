@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}
+Exercício 01 - Saudação simples
+{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_02/base_javascript.css') }}">
+{% endblock %}
+
+
+{% block content %}
+<div class="exercicios-container">
+    <div class="exercicio">
+        <h1>Exercício 01</h1>
+        <p>Crie uma página HTML integrada ao Flask que apresente um botão chamado
+Executar saudação.
+Crie um arquivo chamado saudacao_simples.js para desenvolver a
+funcionalidade.
+Declare uma função chamada saudacao, que deverá receber o nome de uma
+pessoa como parâmetro e retornar uma mensagem de saudação utilizando return.
+Ao clicar no botão, execute a função utilizando pelo menos três nomes diferentes.
+Apresente todas as mensagens retornadas diretamente na página HTM 
+            </p>
+    </div>
+
+    <div class="exercicio">
+        <h1>Executar saudação</h1>
+        
+        <label for="nome">Digite o nome:</label>
+        <input type="text" id="nome">
+        
+
+        <button id="calcular">Executar</button>
+
+    </div>
+    <div id="resultado" class="resultado">
+
+    </div>
+
+</div>
+{% endblock %}
+
+{% block script %}
+<script src="{{url_for('static', filename='js/fundamentos/lista_05/ex_01.js')}}" defer></script>
+{% endblock %}

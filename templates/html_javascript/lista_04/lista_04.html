@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}
+    Lista 02 - Operadores
+{% endblock %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_01/lista_01.css') }}">
+{% endblock %}
+
+
+{% block content %}
+    <div class="exercicios-container">
+        <ul id="ul-container">
+            <li><a href="{{url_for('lista_03_ex_01')}}">Exercício 01: Verificar idade</a></li>
+            <li><a href="{{url_for('lista_03_ex_02')}}">Exercício 02: Verificar idade 2</a></li>
+            <li><a href="{{url_for('lista_03_ex_03')}}">Exercício 03: Nota estudante </a></li>
+            <li><a href="{{url_for('lista_03_ex_04')}}">Exercício 04: idade, cadastro e bloqueio de conta </a></li>
+            <li><a href="{{url_for('lista_03_ex_05')}}">Exercício 05: Dia da semana </a></li>
+            <li><a href="{{url_for('lista_03_ex_06')}}">Exercício 06:  </a></li>
+            <li><a href="{{url_for('lista_03_ex_07')}}">Exercício 07:  </a></li>
+            <li><a href="{{url_for('lista_03_ex_08')}}">Exercício 08:  </a></li>
+            <li><a href="{{url_for('lista_03_ex_09')}}">Exercício 09:  </a></li>
+            <li><a href="{{url_for('lista_03_ex_10')}}">Exercício 10:  </a></li>
+            <li><a href="{{url_for('lista_03_ex_11')}}">Exercício 11:  </a></li>
+            <li><a href="{{url_for('lista_03_ex_12')}}">Exercício 12:  </a></li>
+            <li><a href="{{url_for('lista_03_ex_13')}}">Exercício 13:  </a></li>
+            <li><a href="{{url_for('lista_03_ex_14')}}">Exercício 14:  </a></li>
+            <li><a href="{{url_for('lista_03_ex_15')}}">Exercício 15:  </a></li>
+
+
+
+</ul>
+        
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="{{url_for('static', filename='js/fundamentos/lista_01/lista_01.js')}}" defer></script>
+{% endblock %}

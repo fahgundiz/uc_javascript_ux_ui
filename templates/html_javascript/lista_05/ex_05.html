@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}
+Exercício 05 - Dias da semana
+{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/javascript_css/lista_02/base_javascript.css') }}">
+{% endblock %}
+
+
+{% block content %}
+<div class="exercicios-container">
+    <div class="exercicio">
+        <h1>Exercício 05</h1>
+        <p>Crie um programa em JavaScript que declare uma variável para armazenar um 
+            número inteiro correspondente a um dia da semana. 
+            Utilize a estrutura condicional switch para identificar o dia correspondente ao 
+            número informado, considerando que o valor 1 representa domingo, o valor 2 
+            representa segunda-feira e assim sucessivamente até o valor 7, que representa 
+            sábado. 
+            Utilize o comando break para interromper a execução após encontrar o caso 
+            correspondente. 
+            Utilize também o bloco default para apresentar uma mensagem quando o número 
+            informado não corresponder a nenhum dia da semana. 
+            Apresente o número informado e o dia correspondente utilizando console.log(). </p>
+    </div>
+
+    <div class="exercicio">
+        <h1>Dia da semana</h1>
+
+        <label for="dia">Digite um número de 1 a 7:</label>
+        <input type="number" placeholder="1" id="dia">
+
+        <button id="calcular">Verificar</button>
+
+    </div>
+    <div id="resultado" class="resultado">
+        <h1>Resultado aparece aqui</h1>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block script %}
+<script src="{{url_for('static', filename='js/fundamentos/lista_03/ex_05.js')}}" defer></script>
+{% endblock %}
