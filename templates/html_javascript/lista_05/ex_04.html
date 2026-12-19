@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}
-Exercício 04 - idade, cadastro e bloqueio de conta
+Exercício 04 - Área do retangulo
 {% endblock %}
 
 {% block styles %}
@@ -12,44 +12,35 @@ Exercício 04 - idade, cadastro e bloqueio de conta
 <div class="exercicios-container">
     <div class="exercicio">
         <h1>Exercício 04</h1>
-        <p>Desenvolva um programa em JavaScript que declare variáveis para representar as 
-            informações de um usuário, como idade, realização de cadastro e situação de 
-            bloqueio da conta. 
-            Utilize estruturas condicionais aninhadas para realizar as verificações 
-            necessárias. 
-            Primeiramente, verifique se o usuário possui idade igual ou superior a 18 anos. 
-            Caso essa condição seja verdadeira, verifique se o usuário realizou o cadastro. 
-            Caso o cadastro tenha sido realizado, verifique se a conta está bloqueada. 
-            Apresente mensagens diferentes para cada situação identificada, indicando se o 
-            acesso foi permitido ou negado e o motivo correspondente. 
-            Utilize console.log() para apresentar os resultados. </p>
+        <p>Desenvolva uma página HTML para calcular a área de um retângulo e o dobro de
+um número.
+A página deverá possuir campos para informar a base e a altura de um retângulo,
+além de um campo para informar um número que deverá ser dobrado.
+Crie um arquivo chamado operacoes_funcoes.js para desenvolver a
+funcionalidade.
+Declare uma expressão de função armazenada em uma variável chamada
+calcularArea.
+A função deverá receber a base e a altura como parâmetros e retornar o resultado
+da multiplicação.
+Em seguida, declare uma arrow function chamada calcularDobro, que deverá
+receber um número e retornar o dobro do valor.
+Utilize addEventListener() para capturar os eventos de clique dos botões.
+Apresente diretamente na página a área calculada e o dobro do número
+informado</p>
     </div>
 
     <div class="exercicio">
         <h1>Verificação idade, conta e cadastro</h1>
 
-        <label for="idade">Digite sua idade:</label>
-        <input type="number" placeholder="18" id="idade">
+        <label for="base">Digite a base:</label>
+        <input type="number" placeholder="10" id="base">
 
-        <div class="select-container">
-            <label for="cadastro">Realizou cadastro:</label>
-            <select name="cadastro" id="cadastro">
-                <option value="" disabled selected>Selecione uma opção</option>
-                <option value="true">Sim</option>
-                <option value="false">Não</option>
+        <label for="altura">Digite a altura:</label>
+        <input type="number" placeholder="10" id="altura">
 
-            </select>
-        </div>
-
-        <div class="select-container">
-            <label for="conta">Conta bloqueada</label>
-            <select name="conta" id="conta">
-                <option value="" disabled selected>Selecione uma opção</option>
-                <option value="true">Sim</option>
-                <option value="false">Não</option>
-
-            </select>
-        </div>
+        <label for="dobro">Número para ser dobrado:</label>
+        <input type="number" placeholder="10" id="dobro">
+        
 
         <button id="calcular">Verificar</button>
 
@@ -62,5 +53,5 @@ Exercício 04 - idade, cadastro e bloqueio de conta
 {% endblock %}
 
 {% block script %}
-<script src="{{url_for('static', filename='js/fundamentos/lista_03/ex_04.js')}}" defer></script>
+<script src="{{url_for('static', filename='js/fundamentos/lista_05/ex_04.js')}}" defer></script>
 {% endblock %}
