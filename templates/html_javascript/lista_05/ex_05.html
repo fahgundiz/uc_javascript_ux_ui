@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}
-Exercício 05 - Dias da semana
+Exercício 05 - Número positivo, negativo ou zero.
 {% endblock %}
 
 {% block styles %}
@@ -12,24 +12,26 @@ Exercício 05 - Dias da semana
 <div class="exercicios-container">
     <div class="exercicio">
         <h1>Exercício 05</h1>
-        <p>Crie um programa em JavaScript que declare uma variável para armazenar um 
-            número inteiro correspondente a um dia da semana. 
-            Utilize a estrutura condicional switch para identificar o dia correspondente ao 
-            número informado, considerando que o valor 1 representa domingo, o valor 2 
-            representa segunda-feira e assim sucessivamente até o valor 7, que representa 
-            sábado. 
-            Utilize o comando break para interromper a execução após encontrar o caso 
-            correspondente. 
-            Utilize também o bloco default para apresentar uma mensagem quando o número 
-            informado não corresponder a nenhum dia da semana. 
-            Apresente o número informado e o dia correspondente utilizando console.log(). </p>
+        <p>Crie uma página HTML para verificar se um número é positivo, negativo ou igual a
+zero.
+A página deverá possuir um campo numérico e um botão para realizar a
+verificação.
+Crie um arquivo chamado verificar_numero.js para desenvolver a funcionalidade.
+Declare uma função chamada verificarNumero, que deverá receber um número
+como parâmetro.
+Utilize estruturas condicionais para identificar se o número é positivo, negativo ou
+igual a zero.
+A função deverá retornar uma mensagem correspondente à situação encontrada.
+Utilize addEventListener() para capturar o evento de clique do botão.
+Apresente diretamente na página o número informado e a classificação realizada
+pela função </p>
     </div>
 
     <div class="exercicio">
-        <h1>Dia da semana</h1>
+        <h1>Número positivo, negativo ou zero</h1>
 
-        <label for="dia">Digite um número de 1 a 7:</label>
-        <input type="number" placeholder="1" id="dia">
+        <label for="numero">Digite um número:</label>
+        <input type="number" placeholder="1" id="numero">
 
         <button id="calcular">Verificar</button>
 
@@ -42,5 +44,5 @@ Exercício 05 - Dias da semana
 {% endblock %}
 
 {% block script %}
-<script src="{{url_for('static', filename='js/fundamentos/lista_03/ex_05.js')}}" defer></script>
+<script src="{{url_for('static', filename='js/fundamentos/lista_05/ex_05.js')}}" defer></script>
 {% endblock %}

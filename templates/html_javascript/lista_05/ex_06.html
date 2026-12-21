@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}
-Exercício 06 - Idade e ingresso
+Exercício 06 - Mostrar informações
 {% endblock %}
 
 {% block styles %}
@@ -12,44 +12,40 @@ Exercício 06 - Idade e ingresso
 <div class="exercicios-container">
     <div class="exercicio">
         <h1>Exercício 06</h1>
-        <p>Desenvolva um programa em JavaScript que declare duas variáveis para 
-            representar a idade de uma pessoa e a existência de um ingresso. 
-            Utilize o operador lógico && em conjunto com uma estrutura condicional if para 
-            verificar se a pessoa possui idade igual ou superior a 18 anos e também possui 
-            ingresso. 
-            Caso as duas condições sejam verdadeiras, apresente a mensagem "Entrada 
-            permitida". 
-            Caso contrário, apresente a mensagem "Entrada negada". 
-            Utilize console.log() para apresentar os valores das variáveis e o resultado da 
-            verificação.  </p>
+        <p>Desenvolva uma página HTML para apresentar informações de uma pessoa.
+A página deverá possuir um botão chamado "Mostrar informações".
+Crie um arquivo chamado escopo_funcoes.js para desenvolver a funcionalidade.
+Declare uma variável global contendo o nome de uma pessoa.
+Em seguida, crie uma função chamada mostrarInformacoes, que deverá acessar a
+variável global e apresentar seu conteúdo.
+Dentro da função, declare uma variável local contendo a idade da pessoa.
+Apresente também o valor da variável local.
+Utilize addEventListener() para capturar o evento de clique do botão.
+Apresente diretamente na página o nome e a idade da pessoa.
+Ao finalizar, explique a diferença entre variáveis globais e locais e por que a
+variável local não pode ser acessada fora da função.</p>
     </div>
 
     <div class="exercicio">
         <h1>Verificação idade e ingresso</h1>
 
-        <label for="idade">Digite sua idade:</label>
-        <input type="number" placeholder="18" id="idade">
 
-        <div class="select-container">
-            <label for="conta">Possui ingresso</label>
-            <select name="conta" id="conta">
-                <option value="" disabled selected>Selecione uma opção</option>
-                <option value="true">Sim</option>
-                <option value="false">Não</option>
-
-            </select>
-        </div>
-
-        <button id="calcular">Verificar</button>
+        <button id="calcular">Mostrar informações</button>
 
     </div>
     <div id="resultado" class="resultado">
         <h1>Resultado aparece aqui</h1>
     </div>
 
+    <div class="exercicio">
+        <h1>Explicação: variáveis globais e locais</h1>
+        <p>Variáveis globais existem no programa inteiro, enquanto as as variáveis locais so existem dentro da função onde foram criadas</p>
+        <p>A variável local não pode ser acessada fora da função por que quando a função roda o javascript aloca um espaço temporário para ela, assim que a função retorna, esse espaço é descartado ou liberado. Fora dele a variável nao existe mais.</p>
+    </div>
+
 </div>
 {% endblock %}
 
 {% block script %}
-<script src="{{url_for('static', filename='js/fundamentos/lista_03/ex_06.js')}}" defer></script>
+<script src="{{url_for('static', filename='js/fundamentos/lista_05/ex_06.js')}}" defer></script>
 {% endblock %}
