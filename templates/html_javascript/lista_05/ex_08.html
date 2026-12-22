@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}
-Exercício 01 - Operadores aritméticos
+Exercício 08 - Calculadora
 {% endblock %}
 
 {% block styles %}
@@ -11,18 +11,28 @@ Exercício 01 - Operadores aritméticos
 {% block content %}
 <div class="exercicios-container">
     <div class="exercicio">
-        <h1>Exercício 01</h1>
-        <p>Crie um programa em JavaScript que declare duas variáveis numéricas e
-            armazene valores diferentes em cada uma delas. Em seguida, utilize os
-            operadores aritméticos para realizar as operações de adição, subtração,
-            multiplicação, divisão, resto da divisão e exponenciação.
-            Utilize console.log() para apresentar os valores utilizados e os resultados de cada
-            operação. Ao finalizar, identifique a finalidade de cada operador aritmético
-            utilizado.</p>
+        <h1>Exercício 08</h1>
+        <p>Desenvolva uma calculadora utilizando HTML e JavaScript dentro do projeto Flask.
+A página deverá possuir dois campos numéricos para informar os valores
+utilizados no cálculo e um campo de seleção para escolher a operação
+matemática.
+Disponibilize as seguintes operações: adição, subtração, multiplicação e divisão.
+Crie um arquivo chamado calculadora_funcoes.js para desenvolver a
+funcionalidade.
+Declare uma função específica para cada operação matemática.
+Cada função deverá receber dois parâmetros e retornar o resultado utilizando
+return.
+Utilize addEventListener() para capturar o evento de clique do botão responsável
+por realizar o cálculo.
+Utilize uma estrutura condicional ou switch para identificar a operação
+selecionada.
+Verifique se os valores informados são válidos e impeça a divisão por zero.
+Apresente diretamente na página os números informados, a operação
+selecionada e o resultado calculado.</p>
     </div>
 
     <div class="exercicio">
-        <h1>Operadores aritméticos</h1>
+        <h1>Calculadora</h1>
 
         <label for="numero1">Número 1:</label>
         <input type="number" placeholder="2" id="numero1">
@@ -52,5 +62,5 @@ Exercício 01 - Operadores aritméticos
 {% endblock %}
 
 {% block script %}
-<script src="{{url_for('static', filename='js/fundamentos/lista_02/ex_01.js')}}" defer></script>
+<script src="{{url_for('static', filename='js/fundamentos/lista_05/ex_08.js')}}" defer></script>
 {% endblock %}
