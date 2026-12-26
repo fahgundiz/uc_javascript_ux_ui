@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}
-Exercício 01 - Operadores aritméticos
+Exercício 10 - Conversao de temperatura
 {% endblock %}
 
 {% block styles %}
@@ -11,33 +11,39 @@ Exercício 01 - Operadores aritméticos
 {% block content %}
 <div class="exercicios-container">
     <div class="exercicio">
-        <h1>Exercício 01</h1>
-        <p>Crie um programa em JavaScript que declare duas variáveis numéricas e
-            armazene valores diferentes em cada uma delas. Em seguida, utilize os
-            operadores aritméticos para realizar as operações de adição, subtração,
-            multiplicação, divisão, resto da divisão e exponenciação.
-            Utilize console.log() para apresentar os valores utilizados e os resultados de cada
-            operação. Ao finalizar, identifique a finalidade de cada operador aritmético
-            utilizado.</p>
+        <h1>Exercício 10</h1>
+        <p>Desenvolva uma funcionalidade de conversão de temperaturas utilizando HTML e
+JavaScript dentro do projeto Flask.
+A página deverá possuir um campo para informar uma temperatura e um campo
+de seleção para escolher o tipo de conversão.
+Disponibilize as seguintes opções: Celsius para Fahrenheit e Fahrenheit para
+Celsius.
+Crie um arquivo chamado conversao_temperatura.js para desenvolver a
+funcionalidade.
+Declare duas funções diferentes para realizar as conversões.
+Cada função deverá receber a temperatura como parâmetro e retornar o resultado
+utilizando return.
+Utilize addEventListener() para capturar o evento de clique do botão responsável
+pela conversão.
+Utilize uma estrutura condicional ou switch para identificar a conversão
+selecionada.
+Apresente diretamente na página a temperatura original, o tipo de conversão
+escolhido e o resultado obtido.</p>
     </div>
 
     <div class="exercicio">
         <h1>Operadores aritméticos</h1>
 
-        <label for="numero1">Número 1:</label>
-        <input type="number" placeholder="2" id="numero1">
+        <label for="temperatura">Digite a temperatura:</label>
+        <input type="number" placeholder="30" id="temperatura">
 
-        <label for="numero2">Número 2:</label>
-        <input type="number" placeholder="2" id="numero2">
 
         <div class="select-container">
-            <label for="operador">Escolha o operador</label>
+            <label for="operador">Escolha a opção</label>
             <select name="operador" id="operador">
-                <option value="" disabled selected>Selecione um operador</option>
-                <option value="+">+</option>
-                <option value="-">-</option>
-                <option value="*">*</option>
-                <option value="/">/</option>
+                <option value="" disabled selected>Selecione uma conversão</option>
+                <option value="1">Celsius para Fahrenheit</option>
+                <option value="2">Fahrenheit para Celsius</option>
             </select>
         </div>
 
@@ -52,5 +58,5 @@ Exercício 01 - Operadores aritméticos
 {% endblock %}
 
 {% block script %}
-<script src="{{url_for('static', filename='js/fundamentos/lista_02/ex_01.js')}}" defer></script>
+<script src="{{url_for('static', filename='js/fundamentos/lista_05/ex_10.js')}}" defer></script>
 {% endblock %}
