@@ -11,37 +11,40 @@ Exercício 01 - Operadores aritméticos
 {% block content %}
 <div class="exercicios-container">
     <div class="exercicio">
-        <h1>Exercício 01</h1>
-        <p>Crie um programa em JavaScript que declare duas variáveis numéricas e
-            armazene valores diferentes em cada uma delas. Em seguida, utilize os
-            operadores aritméticos para realizar as operações de adição, subtração,
-            multiplicação, divisão, resto da divisão e exponenciação.
-            Utilize console.log() para apresentar os valores utilizados e os resultados de cada
-            operação. Ao finalizar, identifique a finalidade de cada operador aritmético
-            utilizado.</p>
+        <h1>Exercício 11</h1>
+        <p>Desenvolva uma funcionalidade de consulta de produtos utilizando HTML e
+JavaScript dentro do projeto Flask.
+A página deverá possuir um botão responsável por apresentar as informações dos
+produtos cadastrados.
+Crie um arquivo chamado consulta_produtos_funcoes.js para desenvolver a
+funcionalidade.
+Utilize um array contendo objetos JavaScript para armazenar informações de
+diferentes produtos, como nome, preço e quantidade disponível.
+Declare uma função chamada listarProdutos, responsável por percorrer o array
+utilizando for...of e apresentar as informações dos produtos diretamente na
+página.
+Declare outra função chamada calcularValorEstoque, responsável por percorrer
+os produtos, calcular o valor total do estoque e retornar o resultado.
+Utilize addEventListener() para capturar o evento de clique do botão responsável
+por realizar a consulta.
+Apresente o nome de cada produto, seu preço, sua quantidade disponível e o valor
+total do estoque.</p>
     </div>
 
     <div class="exercicio">
-        <h1>Operadores aritméticos</h1>
+        <h1>Cadastro produtos</h1>
 
-        <label for="numero1">Número 1:</label>
-        <input type="number" placeholder="2" id="numero1">
+        <label for="nome">Nome: </label>
+        <input type="text" placeholder="Agua" id="nome">
+        
+        <label for="preco">Preço:</label>
+        <input type="number" placeholder="10" id="preco">
 
-        <label for="numero2">Número 2:</label>
-        <input type="number" placeholder="2" id="numero2">
+        <label for="quantidade">Quantidade disponível:</label>
+        <input type="number" placeholder="10" id="quantidade">
+        
 
-        <div class="select-container">
-            <label for="operador">Escolha o operador</label>
-            <select name="operador" id="operador">
-                <option value="" disabled selected>Selecione um operador</option>
-                <option value="+">+</option>
-                <option value="-">-</option>
-                <option value="*">*</option>
-                <option value="/">/</option>
-            </select>
-        </div>
-
-        <button id="calcular">Calcular</button>
+        <button id="calcular">Cadastro</button>
 
     </div>
     <div id="resultado" class="resultado">
@@ -52,5 +55,5 @@ Exercício 01 - Operadores aritméticos
 {% endblock %}
 
 {% block script %}
-<script src="{{url_for('static', filename='js/fundamentos/lista_02/ex_01.js')}}" defer></script>
+<script src="{{url_for('static', filename='js/fundamentos/lista_05/ex_11.js')}}" defer></script>
 {% endblock %}
